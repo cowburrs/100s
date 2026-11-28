@@ -96,7 +96,7 @@ Hachi: A Dog's Tale
 The Incredibles
 Trainspotting
 Joker
-Before Sunrise
+<!-- Before Sunrise -->
 Before Sunset
 Pirates of the Caribbean: The Curse of the Black Pearl
 Snatch
@@ -107,6 +107,7 @@ Finding Nemo
 How to Train Your Dragon
 American psycho
 <!-- Her -->
+lala land
 
 
 ---
